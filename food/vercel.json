@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/forms/d/e/([^/]+)/viewform",
+      "destination": "/forms/d/e/$1/viewform.html"
+    },
+    {
+      "source": "/forms/d/e/([^/]+)/?$",
+      "destination": "/forms/d/e/$1/viewform.html"
+    }
+  ]
+}

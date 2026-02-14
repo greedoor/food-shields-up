@@ -1,0 +1,17 @@
+{
+  "name": "shields-up-registration-form",
+  "version": "1.0.0",
+  "description": "SHIELDS UP Hackathon Registration Form",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'No build step required for static site'",
+    "deploy": "vercel --prod"
+  },
+  "keywords": [
+    "form",
+    "registration",
+    "hackathon"
+  ],
+  "author": "",
+  "license": "MIT"
+}

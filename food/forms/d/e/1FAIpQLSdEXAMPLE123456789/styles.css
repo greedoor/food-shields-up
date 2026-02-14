@@ -1,0 +1,337 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Google Sans', 'Roboto', Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #202124;
+    line-height: 1.5;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 760px;
+    margin: 0 auto;
+    position: relative;
+}
+
+/* SHIELDS UP Banner Styles */
+.banner {
+    background: linear-gradient(135deg, #16a34a 0%, #15803d 50%, #166534 100%);
+    border-radius: 8px 8px 0 0;
+    padding: 40px 30px;
+    position: relative;
+    overflow: hidden;
+}
+
+.banner::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        radial-gradient(circle at 30% 50%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+        linear-gradient(45deg, rgba(255, 255, 255, 0.05) 25%, transparent 25%),
+        linear-gradient(-45deg, rgba(255, 255, 255, 0.05) 25%, transparent 25%);
+    background-size: 100% 100%, 20px 20px, 20px 20px;
+    opacity: 0.3;
+}
+
+.banner-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    z-index: 1;
+}
+
+.banner-left {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.banner-center {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner-right {
+    flex: 1;
+    text-align: right;
+}
+
+.shield-logo-small {
+    width: 40px;
+    height: 40px;
+}
+
+.shield-icon-small {
+    width: 100%;
+    height: 100%;
+    filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.5));
+}
+
+.banner-text {
+    color: #ffffff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.banner-subtitle {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 14px;
+    margin-top: 5px;
+    font-weight: 300;
+    font-family: 'Roboto', Arial, sans-serif;
+}
+
+.shield-illustration {
+    width: 80px;
+    height: 80px;
+    position: relative;
+}
+
+.shield-graphic {
+    width: 100%;
+    height: 100%;
+    filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.5));
+}
+
+/* Form Card Styles */
+.form-card {
+    background: #ffffff;
+    border-radius: 0 0 8px 8px;
+    padding: 40px 30px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+}
+
+.form-title {
+    font-size: 32px;
+    font-weight: 400;
+    color: #202124;
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+
+.form-description {
+    margin-bottom: 30px;
+    color: #5f6368;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.form-description p {
+    margin-bottom: 10px;
+}
+
+/* Account Info Styles */
+.account-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #e0e0e0;
+    margin-bottom: 20px;
+}
+
+.account-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.user-email {
+    color: #5f6368;
+    font-size: 14px;
+}
+
+.change-account {
+    color: #1a73e8;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.change-account:hover {
+    text-decoration: underline;
+}
+
+.cloud-icon {
+    width: 20px;
+    height: 20px;
+    color: #5f6368;
+}
+
+/* Required Note */
+.required-note {
+    color: #d93025;
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+.required-asterisk {
+    color: #d93025;
+    font-weight: 500;
+}
+
+/* Form Field Styles */
+.form-field {
+    margin-bottom: 30px;
+}
+
+.field-label {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    color: #202124;
+    margin-bottom: 8px;
+}
+
+.form-input,
+.form-textarea {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 14px;
+    border: 1px solid #dadce0;
+    border-radius: 4px;
+    background-color: #ffffff;
+    color: #202124;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    font-family: inherit;
+}
+
+.form-input:focus,
+.form-textarea:focus {
+    outline: none;
+    border-color: #1a73e8;
+    box-shadow: 0 0 0 2px rgba(26, 115, 232, 0.1);
+}
+
+.form-input::placeholder,
+.form-textarea::placeholder {
+    color: #9aa0a6;
+}
+
+.form-textarea {
+    resize: vertical;
+    min-height: 100px;
+    line-height: 1.5;
+}
+
+.checkbox-container {
+    margin-top: 10px;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.form-checkbox {
+    margin-top: 2px;
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    accent-color: #1a73e8;
+}
+
+.checkbox-label {
+    font-size: 13px;
+    color: #5f6368;
+    cursor: pointer;
+    line-height: 1.4;
+    user-select: none;
+}
+
+/* Form Actions */
+.form-actions {
+    margin-top: 40px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.submit-button {
+    background-color: #1a73e8;
+    color: #ffffff;
+    border: none;
+    padding: 10px 24px;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s, box-shadow 0.2s;
+    font-family: inherit;
+}
+
+.submit-button:hover {
+    background-color: #1557b0;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+}
+
+.submit-button:active {
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* Footer Styles */
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    padding: 0 10px;
+}
+
+.help-icon,
+.edit-icon {
+    width: 24px;
+    height: 24px;
+    color: #5f6368;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.help-icon:hover,
+.edit-icon:hover {
+    color: #202124;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .banner-content {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .banner-text {
+        font-size: 28px;
+    }
+
+    .banner-left,
+    .banner-right {
+        text-align: center;
+    }
+
+    .form-title {
+        font-size: 24px;
+    }
+
+    .form-card {
+        padding: 30px 20px;
+    }
+
+    .account-info {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
